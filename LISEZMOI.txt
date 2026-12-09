@@ -1,0 +1,9 @@
+COMPTA SCOLAIRE - déploiement sur Cloudflare Pages
+
+1. Cloudflare > Workers & Pages > Create > Pages > Upload assets.
+2. Donnez un nom au projet, puis déposez ce fichier ZIP (ou le dossier).
+3. Cliquez sur Deploy et copiez l'adresse obtenue (xxx.pages.dev).
+4. Supabase > Authentication > URL Configuration :
+   - Site URL : l'adresse Cloudflare
+   - Redirect URLs : la même adresse
+   (sans cela, les e-mails de confirmation et de mot de passe oublié ne marchent pas)
